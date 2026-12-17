@@ -24,6 +24,26 @@ The application provides a centralized dashboard, project management features, a
 - Data validation and error handling.
 - Persistent cloud database storage.
 
+## Application Screenshots
+
+### Login Page
+![EcoTrack Login](screenshots/login.png)
+
+### Dashboard
+![EcoTrack Dashboard](screenshots/dashboard.png)
+
+### Projects Management
+![EcoTrack Projects](screenshots/projects.png)
+
+### Project List
+![EcoTrack Project List](screenshots/projectslist.png)
+
+### Activities Management
+![EcoTrack Activities](screenshots/activities1.png)
+
+### Reports and Analytics
+![EcoTrack Reports](screenshots/reports.png)
+
 ## Technology Stack
 
 ### Frontend
@@ -67,6 +87,14 @@ EcoTrack/
 │   ├── middleware/
 │   ├── server.js
 │   └── package.json
+│
+├── screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── projects.png
+│   ├── projectslist.png
+│   ├── activities1.png
+│   └── reports.png
 │
 ├── .gitignore
 └── README.md
