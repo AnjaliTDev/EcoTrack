@@ -14,7 +14,7 @@ export function AuthProvider({ children }) {
   });
 
   const login = async (email, password) => {
-    const response = await fetch('http://10.19.73.211:5000/api/auth/login', {
+    const response = await fetch('http://https://ecotrack-backend-7y1s.onrender.com/api/auth/login', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'

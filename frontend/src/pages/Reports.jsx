@@ -23,8 +23,8 @@ import {
   Leaf
 } from 'lucide-react'
 
-const PROJECTS_API = 'http://10.19.73.211:5000/api/projects'
-const ACTIVITIES_API = 'http://10.19.73.211:5000/api/activities'
+const PROJECTS_API = 'http://https://ecotrack-backend-7y1s.onrender.com/api/projects'
+const ACTIVITIES_API = 'http://https://ecotrack-backend-7y1s.onrender.com/api/activities'
 
 function Reports() {
   const { token } = useAuth()
