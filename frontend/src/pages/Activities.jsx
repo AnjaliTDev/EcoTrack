@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import { Plus, Pencil, Trash2, TreePine, Waves, Recycle } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 
-const API_URL = 'http://https://ecotrack-backend-7y1s.onrender.com/api/activities'
+const API_URL = 'https://ecotrack-backend-7y1s.onrender.com/api/activities'
 
 function Activities() {
   const { token, user } = useAuth()

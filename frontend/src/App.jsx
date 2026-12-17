@@ -122,7 +122,7 @@ function Dashboard() {
     const fetchProjects = async () => {
       try {
         const response = await fetch(
-          'http://https://ecotrack-backend-7y1s.onrender.com/api/projects',
+          'https://ecotrack-backend-7y1s.onrender.com/api/projects',
           {
             headers: {
               Authorization: `Bearer ${token}`
